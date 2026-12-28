@@ -1,0 +1,5 @@
+# requirements.txt
+torch>=2.5
+safetensors>=0.4
+sentencepiece>=0.2
+numpy>=1.26
